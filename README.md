@@ -1,16 +1,20 @@
-# MachineLearningPractice
+# Machine Learning Practice
 
-I used these exercises to practice regression and classification with scikit-learn and to write gradient descent from scratch. The datasets are California housing and MNIST handwritten digits.
+This repository contains exercises I used to learn machine learning, including regression, classification, and gradient descent. Some models use scikit-learn, while others explore the underlying algorithms directly. The exercises use California housing and MNIST handwritten digits.
 
 ## Exercises
 
-- `california_housing_model.py` predicts median house values for California census block groups. I compared my gradient descent model with scikit-learn's linear regression, decision tree, and random forest. I learned to split the data before selecting features and fitting the scaler.
-- `digit_classification.py` classifies MNIST's 28 × 28 handwritten digit images with scikit-learn's stochastic gradient descent (SGD) and random forest classifiers. I compared their accuracy on the same held-out images and looked at individual predictions.
-- `linearReg.py` fits median house value from median income in the California housing data. Writing my own slope and intercept updates helped me see how a gradient descent fit compares with scikit-learn's least-squares line.
+| File | Description |
+| --- | --- |
+| [california_housing_model.py](california_housing_model.py) | California housing price prediction, comparing custom gradient descent with scikit-learn linear regression, decision tree, and random forest models. |
+| [digit_classification.py](digit_classification.py) | MNIST handwritten digit classification using stochastic gradient descent (SGD) and random forest classifiers. |
+| [linearReg.py](linearReg.py) | Single-feature linear regression of house value against median income, comparing custom gradient descent with scikit-learn's least-squares fit. |
+
+I used the housing exercise to practice splitting the data before selecting features and fitting the scaler. Writing the slope and intercept updates in `linearReg.py` helped me understand the fit, while the digit exercise let me compare classifiers on the same held-out images.
 
 ## Setup and run
 
-I ran the scripts with Python 3.14. Run these commands from the repository folder.
+The recorded runs used Python 3.14. Run these commands from the repository folder.
 
 ```bash
 python -m pip install -r requirements.txt
