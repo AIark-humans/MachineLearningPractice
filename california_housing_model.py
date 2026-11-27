@@ -41,6 +41,19 @@ training_set, testing_set = split_sets(housing_data, 0.2)
 targets = training_set["MedHouseValue"]
 test_targets = testing_set["MedHouseValue"]
 
+# Original correlation values and notes from the full housing dataset.
+# MedInc           0.688075 <-- Kept corr > 0.3
+# HouseAge         0.105623 <-- Kept due to small corr
+# AveRooms         0.151948 <-- Kept due to small corr
+# AveBedrms       -0.046701 <-- eliminated
+# Population      -0.024650 <-- eliminated
+# AveOccup        -0.023737 <-- eliminated
+# Latitude        -0.144160 <-- eliminated
+# Longitude       -0.045967 <-- eliminated
+# MedHouseValue    1.000000 <-- eliminated (since its the target)
+# RmBdrmRatio      0.383672 <-- Kept corr > 0.3
+# PopBdrmRatio    -0.016603 <-- eliminated
+
 # Keep the four features with the highest training-set correlations.
 correlations = training_set.corr()["MedHouseValue"].drop("MedHouseValue")
 num_attribs = correlations.nlargest(4).index.tolist()
