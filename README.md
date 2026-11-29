@@ -16,7 +16,7 @@ I used the housing exercise to practice splitting the data before selecting feat
 
 ### California housing
 
-I used seed 42 for the 80/20 split (16,512 training rows and 4,128 test rows). The script uses the four features with the highest training-set correlations with house value and fits the scaler on the training rows. Test root mean squared error (RMSE) is measured in units of $100,000. [California housing dataset](https://scikit-learn.org/stable/modules/generated/sklearn.datasets.fetch_california_housing.html)
+I used seed 42 for the 80/20 split (16,512 training rows and 4,128 test rows). The script uses the four features with the highest training-set correlations with house value and fits the scaler on the training rows. Test root mean squared error (RMSE) is measured in units of $100,000.
 
 | Model | Test RMSE |
 | --- | ---: |
@@ -27,7 +27,7 @@ I used seed 42 for the 80/20 split (16,512 training rows and 4,128 test rows). T
 
 ### MNIST
 
-I trained on the first 60,000 images and tested on the final 10,000. Accuracy is the percentage of test images classified correctly. [OpenML MNIST dataset](https://www.openml.org/d/554)
+I trained on the first 60,000 images and tested on the final 10,000. Accuracy is the percentage of test images classified correctly.
 
 | Model | Test accuracy |
 | --- | ---: |
@@ -39,7 +39,3 @@ I trained on the first 60,000 images and tested on the final 10,000. Accuracy is
 This in-sample plot compares two lines fitted to all 20,640 California housing rows.
 
 ![Median house value versus median income, with fitted lines from custom gradient descent and scikit-learn](linear_regression_comparison.png)
-
-## Reference
-
-Aurélien Géron's *Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow* was a study reference for the housing and digit exercises. [Companion notebooks](https://github.com/ageron/handson-ml3)
