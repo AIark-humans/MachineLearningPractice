@@ -12,19 +12,6 @@ This repository contains exercises I used to learn machine learning, including r
 
 I used the housing exercise to practice splitting the data before selecting features and fitting the scaler. Writing the slope and intercept updates in `linearReg.py` helped me understand the fit, while the digit exercise let me compare classifiers on the same held-out images.
 
-## Setup and run
-
-The recorded runs used Python 3.14. Run these commands from the repository folder.
-
-```bash
-python -m pip install -r requirements.txt
-python california_housing_model.py
-python digit_classification.py
-python linearReg.py
-```
-
-scikit-learn downloads and caches each dataset on first use, so those runs require internet access. The digit classification and single-feature regression scripts open Matplotlib plots.
-
 ## Results
 
 ### California housing
