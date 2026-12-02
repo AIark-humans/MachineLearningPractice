@@ -36,6 +36,8 @@ I trained on the first 60,000 images and tested on the final 10,000. Accuracy is
 
 ### Single-feature regression
 
-This in-sample plot compares two lines fitted to all 20,640 California housing rows.
-
-![Median house value versus median income, with fitted lines from custom gradient descent and scikit-learn](linear_regression_comparison.png)
+<p align="center">
+  <a href="linear_regression_comparison.png"><img src="linear_regression_comparison.png" alt="Median house value versus median income, with fitted lines from custom gradient descent and scikit-learn" width="720"></a>
+  <br>
+  <em>In-sample comparison of lines fitted to all 20,640 California housing rows.</em>
+</p>
