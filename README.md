@@ -1,6 +1,6 @@
 # Machine Learning Practice
 
-**TL;DR:** Exercises I used to learn regression, gradient descent and classification.
+**Summary:** Exercises I used to learn regression, gradient descent and classification.
 
 ## Problem
 
@@ -8,11 +8,11 @@ I wanted to understand how basic machine learning algorithms work and compare my
 
 ## What I did
 
-I wrote a linear regression model using gradient descent and used scikit-learn models for California housing and MNIST. I compared their test-set performance.
+I wrote a linear regression model using gradient descent and used scikit-learn models for California housing and the Modified National Institute of Standards and Technology (MNIST) handwritten-digit dataset. I compared their test-set performance.
 
 ## Results
 
-California housing test RMSE (units of $100,000):
+California housing test root-mean-square error (RMSE) (units of $100,000):
 
 | Model | Test RMSE |
 | --- | ---: |
@@ -25,7 +25,7 @@ MNIST:
 
 | Model | Test accuracy |
 | --- | ---: |
-| SGD classifier | 88.86% |
+| Stochastic gradient descent (SGD) classifier | 88.86% |
 | Random forest | 96.89% |
 
 ![In-sample single-feature regression comparison](https://github.com/AIark-humans/MachineLearningPractice/blob/main/linear_regression_comparison.png)
