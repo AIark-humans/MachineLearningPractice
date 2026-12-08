@@ -28,6 +28,8 @@ MNIST:
 | Stochastic gradient descent (SGD) classifier | 88.86% |
 | Random forest | 96.89% |
 
-![In-sample single-feature regression comparison](https://github.com/AIark-humans/MachineLearningPractice/blob/main/linear_regression_comparison.png)
+<p align="center">
+  <img src="linear_regression_comparison.png" alt="In-sample single-feature regression comparison" width="640">
+</p>
 
 [Housing](https://github.com/AIark-humans/MachineLearningPractice/blob/main/california_housing_model.py) · [MNIST](https://github.com/AIark-humans/MachineLearningPractice/blob/main/digit_classification.py) · [Regression](https://github.com/AIark-humans/MachineLearningPractice/blob/main/linearReg.py) · [Technical notes](TECHNICAL_NOTES.md)
