@@ -1,6 +1,6 @@
 # Machine Learning Practice
 
-This repository contains exercises I used to learn machine learning, including regression, classification, and gradient descent. Some models use scikit-learn, while others explore the underlying algorithms directly. The exercises use California housing and MNIST handwritten digits.
+This repository contains exercises I used to learn machine learning, including regression, classification, and gradient descent. Some models use scikit-learn, while others explore the underlying algorithms directly. The exercises use California housing and Modified National Institute of Standards and Technology (MNIST) handwritten digits.
 
 ## Exercises
 
