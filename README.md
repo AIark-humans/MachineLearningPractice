@@ -1,22 +1,18 @@
 # Machine Learning Practice
 
-This repository contains exercises I used to learn machine learning, including regression, classification, and gradient descent. Some models use scikit-learn, while others explore the underlying algorithms directly. The exercises use California housing and MNIST handwritten digits.
+**TL;DR:** Exercises I used to learn regression, gradient descent and classification.
 
-## Exercises
+## Problem
 
-| File | Description |
-| --- | --- |
-| [california_housing_model.py](california_housing_model.py) | California housing price prediction, comparing custom gradient descent with scikit-learn linear regression, decision tree, and random forest models. |
-| [digit_classification.py](digit_classification.py) | MNIST handwritten digit classification using stochastic gradient descent (SGD) and random forest classifiers. |
-| [linearReg.py](linearReg.py) | Single-feature linear regression of house value against median income, comparing custom gradient descent with scikit-learn's least-squares fit. |
+I wanted to understand how basic machine learning algorithms work and compare my own implementations with library models.
 
-I used the housing exercise to practice splitting the data before selecting features and fitting the scaler. Writing the slope and intercept updates in `linearReg.py` helped me understand the fit, while the digit exercise let me compare classifiers on the same held-out images.
+## What I did
+
+I wrote a linear regression model using gradient descent and used scikit-learn models for California housing and MNIST. I compared their test-set performance.
 
 ## Results
 
-### California housing
-
-I used seed 42 for the 80/20 split (16,512 training rows and 4,128 test rows). The script uses the four features with the highest training-set correlations with house value and fits the scaler on the training rows. Test root mean squared error (RMSE) is measured in units of $100,000.
+California housing test RMSE (units of $100,000):
 
 | Model | Test RMSE |
 | --- | ---: |
@@ -25,19 +21,13 @@ I used seed 42 for the 80/20 split (16,512 training rows and 4,128 test rows). T
 | Decision tree | 0.9982 |
 | Random forest | 0.7395 |
 
-### MNIST
-
-I trained on the first 60,000 images and tested on the final 10,000. Accuracy is the percentage of test images classified correctly.
+MNIST:
 
 | Model | Test accuracy |
 | --- | ---: |
 | SGD classifier | 88.86% |
 | Random forest | 96.89% |
 
-### Single-feature regression
+![In-sample single-feature regression comparison](https://github.com/AIark-humans/MachineLearningPractice/blob/main/linear_regression_comparison.png)
 
-<p align="center">
-  <a href="linear_regression_comparison.png"><img src="linear_regression_comparison.png" alt="Median house value versus median income, with fitted lines from custom gradient descent and scikit-learn" width="720"></a>
-  <br>
-  <em>In-sample comparison of lines fitted to all 20,640 California housing rows.</em>
-</p>
+[Housing](https://github.com/AIark-humans/MachineLearningPractice/blob/main/california_housing_model.py) · [MNIST](https://github.com/AIark-humans/MachineLearningPractice/blob/main/digit_classification.py) · [Regression](https://github.com/AIark-humans/MachineLearningPractice/blob/main/linearReg.py) · [Technical notes](TECHNICAL_NOTES.md)
