@@ -16,7 +16,7 @@ I used the housing exercise to practice splitting the data before selecting feat
 
 ### California housing
 
-I used seed 42 for the 80/20 split (16,512 training rows and 4,128 test rows). The script uses the four features with the highest training-set correlations with house value and fits the scaler on the training rows. Test root mean squared error (RMSE) is measured in units of $100,000.
+I used seed 42 for the 80/20 split (16,512 training rows and 4,128 test rows). The script uses the four features with the highest training-set correlations with house value and fits the scaler on the training rows. Root-mean-square error (RMSE) on the test set is measured in units of $100,000.
 
 | Model | Test RMSE |
 | --- | ---: |

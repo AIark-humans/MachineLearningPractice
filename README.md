@@ -1,18 +1,12 @@
 # Machine Learning Practice
 
-**Summary:** Exercises I used to learn regression, gradient descent and classification.
-
-## Problem
-
-I wanted to understand how basic machine learning algorithms work and compare my own implementations with library models.
-
-## What I did
-
-I wrote a linear regression model using gradient descent and used scikit-learn models for California housing and the Modified National Institute of Standards and Technology (MNIST) handwritten-digit dataset. I compared their test-set performance.
+I implemented linear regression with gradient descent and compared it with scikit-learn models on California housing data. In a second exercise, I compared two classifiers on handwritten digits from the Modified National Institute of Standards and Technology (MNIST) dataset.
 
 ## Results
 
-California housing test root-mean-square error (RMSE) (units of $100,000):
+### California housing
+
+Root-mean-square error (RMSE) is measured in units of $100,000 on the test set.
 
 | Model | Test RMSE |
 | --- | ---: |
@@ -21,7 +15,7 @@ California housing test root-mean-square error (RMSE) (units of $100,000):
 | Decision tree | 0.9982 |
 | Random forest | 0.7395 |
 
-MNIST:
+### MNIST handwritten digits
 
 | Model | Test accuracy |
 | --- | ---: |
@@ -32,4 +26,4 @@ MNIST:
   <img src="linear_regression_comparison.png" alt="In-sample single-feature regression comparison" width="640">
 </p>
 
-[Housing](https://github.com/AIark-humans/MachineLearningPractice/blob/main/california_housing_model.py) · [MNIST](https://github.com/AIark-humans/MachineLearningPractice/blob/main/digit_classification.py) · [Regression](https://github.com/AIark-humans/MachineLearningPractice/blob/main/linearReg.py) · [Technical notes](TECHNICAL_NOTES.md)
+[Housing](california_housing_model.py) · [MNIST](digit_classification.py) · [Regression](linearReg.py) · [Technical notes](TECHNICAL_NOTES.md)
